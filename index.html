@@ -1,0 +1,1240 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#ec4899" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="برنامه مطالعاتی الهام بانو" />
+  <title>برنامه مطالعاتی الهام بانو</title>
+  <link id="pwa-manifest" rel="manifest" href="" />
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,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" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light only;
+      --bg-grad: linear-gradient(135deg, #fdf2f8 0%, #eff6ff 55%, #f5f3ff 100%);
+      --card-bg: rgba(255, 255, 255, 0.94);
+      --border-soft: #fbcfe8;
+      --border-blue: #bfdbfe;
+      --pink-main: #ec4899;
+      --pink-dark: #be185d;
+      --pink-light: #fdf2f8;
+      --blue-main: #3b82f6;
+      --blue-dark: #1d4ed8;
+      --blue-light: #eff6ff;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --shadow-sm: 0 4px 14px rgba(236, 72, 153, 0.08);
+      --shadow-md: 0 10px 28px rgba(59, 130, 246, 0.10);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      min-height: 100vh;
+      background: var(--bg-grad);
+      color: var(--text-main);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    .app-container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 14px 12px 36px;
+    }
+
+    /* Header */
+    .app-header {
+      background: var(--card-bg);
+      border: 1.5px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 12px 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .header-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .header-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, #be185d, #2563eb);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .beating-heart {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      color: #ef4444;
+      animation: heartbeat 1.25s infinite ease-in-out;
+      flex-shrink: 0;
+    }
+
+    .beating-heart svg {
+      width: 22px;
+      height: 22px;
+      filter: drop-shadow(0 2px 5px rgba(239, 68, 68, 0.35));
+    }
+
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      20% { transform: scale(1.22); }
+      40% { transform: scale(0.96); }
+      60% { transform: scale(1.16); }
+      80% { transform: scale(1); }
+    }
+
+    .logo-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      background: transparent;
+      padding: 2px;
+    }
+
+    .logo-box img {
+      height: 44px;
+      width: auto;
+      max-width: 96px;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* Tabs */
+    .tabs-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.75);
+      padding: 6px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-blue);
+      margin-bottom: 14px;
+    }
+
+    .tab-btn {
+      border: none;
+      background: transparent;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, #ec4899, #3b82f6);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(236, 72, 153, 0.25);
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    /* KPI Strip - Compact & Balanced */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .kpi-card {
+      background: var(--card-bg);
+      border-radius: var(--radius-md);
+      padding: 12px 10px;
+      border: 1px solid var(--border-blue);
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .kpi-card.pink {
+      border-color: var(--border-soft);
+      background: linear-gradient(180deg, #ffffff 0%, #fdf2f8 100%);
+    }
+
+    .kpi-card.blue {
+      border-color: var(--border-blue);
+      background: linear-gradient(180deg, #ffffff 0%, #eff6ff 100%);
+    }
+
+    .kpi-label {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .kpi-value {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .kpi-card.pink .kpi-value { color: var(--pink-dark); }
+    .kpi-card.blue .kpi-value { color: var(--blue-dark); }
+
+    /* Progress Bar */
+    .progress-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .progress-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 12px;
+      background: #f1f5f9;
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid #e2e8f0;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #ec4899, #8b5cf6, #3b82f6);
+      border-radius: 999px;
+      transition: width 0.4s ease;
+    }
+
+    /* Main Grid */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 14px;
+      align-items: start;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-blue);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-md);
+      width: 100%;
+    }
+
+    .card.pink-border {
+      border-color: var(--border-soft);
+    }
+
+    .card-title {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--pink-dark);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .card-title.blue {
+      color: var(--blue-dark);
+    }
+
+    /* Form */
+    .study-form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 0;
+    }
+
+    .form-group label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 9px 10px;
+      border: 1.5px solid #dbeafe;
+      border-radius: var(--radius-sm);
+      background: #ffffff;
+      color: var(--text-main);
+      font-size: 0.88rem;
+      font-weight: 500;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .form-control:focus {
+      border-color: var(--pink-main);
+      box-shadow: 0 0 0 3px rgba(236, 72, 153, 0.14);
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 62px;
+    }
+
+    .btn-submit {
+      border: none;
+      border-radius: var(--radius-sm);
+      padding: 11px 14px;
+      background: linear-gradient(135deg, #ec4899, #3b82f6);
+      color: #ffffff;
+      font-size: 0.92rem;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 6px 16px rgba(59, 130, 246, 0.22);
+      transition: transform 0.15s ease, opacity 0.2s ease;
+    }
+
+    .btn-submit:active {
+      transform: scale(0.98);
+    }
+
+    .form-feedback {
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 7px 10px;
+      border-radius: 8px;
+      display: none;
+      text-align: center;
+    }
+
+    .form-feedback.visible { display: block; }
+    .form-feedback.success { background: #dcfce7; color: #166534; }
+    .form-feedback.error { background: #fee2e2; color: #991b1b; }
+
+    /* Charts */
+    .charts-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .chart-subtitle {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .subject-bars {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .sub-row {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .sub-row-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      gap: 6px;
+    }
+
+    .sub-name {
+      color: var(--text-main);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .sub-nums {
+      color: var(--blue-dark);
+      flex-shrink: 0;
+      font-size: 0.76rem;
+    }
+
+    .sub-bar-bg {
+      width: 100%;
+      height: 11px;
+      background: #f1f5f9;
+      border-radius: 999px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .sub-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #3b82f6, #ec4899);
+      transition: width 0.35s ease;
+    }
+
+    .sub-target-marker {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: #1e293b;
+      opacity: 0.45;
+    }
+
+    /* Daily Bar Chart (only logged days, auto-scales up) */
+    .daily-chart-wrap {
+      width: 100%;
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+
+    .daily-chart {
+      display: flex;
+      align-items: flex-end;
+      gap: 10px;
+      min-height: 150px;
+      padding: 18px 8px 6px;
+      border-bottom: 1.5px solid #e2e8f0;
+    }
+
+    .daily-bar-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      min-width: 44px;
+      flex: 0 0 auto;
+      height: 125px;
+    }
+
+    .daily-bar-val {
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: var(--pink-dark);
+      margin-bottom: 4px;
+    }
+
+    .daily-bar {
+      width: 26px;
+      border-radius: 8px 8px 2px 2px;
+      background: linear-gradient(180deg, #ec4899 0%, #60a5fa 100%);
+      min-height: 6px;
+      transition: height 0.35s ease;
+    }
+
+    .daily-bar-lbl {
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 5px;
+      white-space: nowrap;
+    }
+
+    .empty-chart-msg {
+      text-align: center;
+      padding: 26px 10px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* All Days Tab */
+    .days-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .day-item {
+      background: #ffffff;
+      border: 1px solid var(--border-blue);
+      border-radius: var(--radius-md);
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .day-item.logged {
+      border-color: #f472b6;
+      background: linear-gradient(90deg, #ffffff 0%, #fdf2f8 100%);
+    }
+
+    .day-item.exam {
+      border-color: #3b82f6;
+      background: linear-gradient(90deg, #eff6ff 0%, #fdf2f8 100%);
+    }
+
+    .day-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .day-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .day-badges {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .badge-plan {
+      background: #eff6ff;
+      color: #1d4ed8;
+    }
+
+    .badge-done {
+      background: #fce7f3;
+      color: #be185d;
+    }
+
+    .day-logs-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      border-top: 1px dashed #e2e8f0;
+      padding-top: 6px;
+    }
+
+    .log-entry-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      background: rgba(255, 255, 255, 0.85);
+      padding: 5px 8px;
+      border-radius: 8px;
+      border: 1px solid #f1f5f9;
+    }
+
+    .log-entry-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .log-entry-sub {
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .log-entry-note {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      word-break: break-word;
+    }
+
+    .btn-del {
+      border: none;
+      background: #fee2e2;
+      color: #b91c1c;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 780px) {
+      .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .main-grid {
+        grid-template-columns: 1fr;
+      }
+      .header-title {
+        font-size: 1rem;
+      }
+      .logo-box img {
+        height: 38px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .app-container {
+        padding: 10px 8px 28px;
+      }
+      .form-row-2 {
+        grid-template-columns: 1fr;
+      }
+      .card {
+        padding: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="header-title-wrap">
+        <h1 class="header-title">
+          <span>برنامه مطالعاتی الهام بانو</span>
+          <span class="beating-heart" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </span>
+        </h1>
+      </div>
+      <div class="logo-box" title="بانک گردشگری">
+        <img src="data:image/png;base64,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" alt="بانک گردشگری" />
+      </div>
+    </header>
+
+    <!-- Tabs -->
+    <nav class="tabs-bar">
+      <button type="button" class="tab-btn active" id="tab-btn-main" onclick="switchTab('main')">ثبت و گزارش</button>
+      <button type="button" class="tab-btn" id="tab-btn-days" onclick="switchTab('days')">همه روزها</button>
+    </nav>
+
+    <!-- Tab 1: Main -->
+    <section class="tab-panel active" id="tab-main">
+      <!-- Compact KPI Grid -->
+      <div class="kpi-grid">
+        <div class="kpi-card pink">
+          <div class="kpi-label">مجموع مطالعه</div>
+          <div class="kpi-value" id="kpi-total-hours">۰ ساعت</div>
+        </div>
+        <div class="kpi-card blue">
+          <div class="kpi-label">پیشرفت کل</div>
+          <div class="kpi-value" id="kpi-progress-pct">۰٪</div>
+        </div>
+        <div class="kpi-card pink">
+          <div class="kpi-label">روزهای ثبت‌شده</div>
+          <div class="kpi-value" id="kpi-logged-days">۰ روز</div>
+        </div>
+        <div class="kpi-card blue">
+          <div class="kpi-label">هدف کل دروس</div>
+          <div class="kpi-value" id="kpi-target-hours">۱۰۰ ساعت</div>
+        </div>
+      </div>
+
+      <!-- Real Progress Bar -->
+      <div class="progress-card">
+        <div class="progress-header">
+          <span>نوار پیشرفت واقعی</span>
+          <span id="progress-label">۰ از ۱۰۰ ساعت</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="main-grid">
+        <!-- Entry Form -->
+        <div class="card pink-border">
+          <div class="card-title">
+            <span>ثبت مطالعه روزانه</span>
+          </div>
+          <form class="study-form" id="study-form" onsubmit="handleStudySubmit(event)">
+            <div class="form-group">
+              <label for="input-day-date">روز برنامه و تاریخ</label>
+              <select class="form-control" id="input-day-date" required></select>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="input-subject">انتخاب درس</label>
+                <select class="form-control" id="input-subject" required></select>
+              </div>
+              <div class="form-group">
+                <label for="input-hours">ساعت مطالعه</label>
+                <input type="number" step="0.25" min="0.25" max="24" class="form-control" id="input-hours" placeholder="مثلاً 2.5" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="input-note">یادداشت روزانه</label>
+              <textarea class="form-control" id="input-note" placeholder="مباحث مطالعه‌شده یا نکات مهم..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">ثبت مطالعه</button>
+            <div class="form-feedback" id="form-feedback"></div>
+          </form>
+        </div>
+
+        <!-- Charts -->
+        <div class="charts-stack">
+          <div class="card">
+            <div class="card-title blue">
+              <span>مقایسه پیشرفت دروس</span>
+              <span class="chart-subtitle" id="subject-scale-hint">مقیاس تا ۲۰ ساعت</span>
+            </div>
+            <div class="subject-bars" id="subject-bars"></div>
+          </div>
+
+          <div class="card pink-border">
+            <div class="card-title">
+              <span>نمودار ساعات مطالعه روزانه</span>
+              <span class="chart-subtitle" id="daily-scale-hint">روزهای ثبت‌شده</span>
+            </div>
+            <div class="daily-chart-wrap" id="daily-chart-wrap"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 2: All Days -->
+    <section class="tab-panel" id="tab-days">
+      <div class="card">
+        <div class="card-title blue">
+          <span>برنامه ۴۰ روزه آزمون بانک گردشگری</span>
+          <span class="chart-subtitle">۱۴۰۵/۱۰/۰۱ تا ۱۴۰۵/۱۱/۰۹</span>
+        </div>
+        <div class="days-list" id="days-list"></div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    // در صورت نیاز به همگام‌سازی ابری با گوگل‌شیت، لینک Web App گوگل اسکریپت خود را در خط زیر قرار دهید:
+    const GOOGLE_SCRIPT_URL = "";
+
+    const STORAGE_KEY = "elham_study_plan_logs_v1";
+    const QUEUE_KEY = "elham_study_plan_sync_queue_v1";
+    const TAB_KEY = "elham_study_plan_active_tab_v1";
+
+    // سرفصل‌ها و اهداف دقیقاً مطابق فایل برنامه_مطالعاتی.csv
+    const SUBJECTS = [
+      { id: "english", name: "زبان انگلیسی", weight: 15, target: 0 },
+      { id: "it", name: "فناوری اطلاعات، مهارت‌های پایه کامپیوتر", weight: 10, target: 20 },
+      { id: "iq", name: "هوش و استعداد تحصیلی", weight: 20, target: 20 },
+      { id: "banking", name: "اصول بانکداری", weight: 20, target: 20 },
+      { id: "comm", name: "ارتباط موثر", weight: 15, target: 20 },
+      { id: "math", name: "ریاضیات و آمار", weight: 20, target: 20 }
+    ];
+
+    // برنامه روزانه دقیقاً مطابق فایل برنامه_مطالعاتی.csv
+    const SCHEDULE_DAYS = [
+      { day: 1, weekday: "سه شنبه", date: "1405/10/01", planned: 2, topic: "" },
+      { day: 2, weekday: "چهار شنبه", date: "1405/10/02", planned: 4, topic: "" },
+      { day: 3, weekday: "پنج شنبه", date: "1405/10/03", planned: 4, topic: "" },
+      { day: 4, weekday: "جمعه", date: "1405/10/04", planned: 4, topic: "" },
+      { day: 5, weekday: "شنبه", date: "1405/10/05", planned: 2, topic: "" },
+      { day: 6, weekday: "یک شنبه", date: "1405/10/06", planned: 2, topic: "" },
+      { day: 7, weekday: "دو شنبه", date: "1405/10/07", planned: 2, topic: "" },
+      { day: 8, weekday: "سه شنبه", date: "1405/10/08", planned: 2, topic: "" },
+      { day: 9, weekday: "چهار شنبه", date: "1405/10/09", planned: 2, topic: "" },
+      { day: 10, weekday: "پنج شنبه", date: "1405/10/10", planned: 4, topic: "" },
+      { day: 11, weekday: "جمعه", date: "1405/10/11", planned: 4, topic: "" },
+      { day: 12, weekday: "شنبه", date: "1405/10/12", planned: 2, topic: "" },
+      { day: 13, weekday: "یک شنبه", date: "1405/10/13", planned: 2, topic: "" },
+      { day: 14, weekday: "دو شنبه", date: "1405/10/14", planned: 2, topic: "" },
+      { day: 15, weekday: "سه شنبه", date: "1405/10/15", planned: 2, topic: "" },
+      { day: 16, weekday: "چهار شنبه", date: "1405/10/16", planned: 4, topic: "" },
+      { day: 17, weekday: "پنج شنبه", date: "1405/10/17", planned: 4, topic: "" },
+      { day: 18, weekday: "جمعه", date: "1405/10/18", planned: 4, topic: "" },
+      { day: 19, weekday: "شنبه", date: "1405/10/19", planned: 2, topic: "" },
+      { day: 20, weekday: "یک شنبه", date: "1405/10/20", planned: 2, topic: "" },
+      { day: 21, weekday: "دو شنبه", date: "1405/10/21", planned: 2, topic: "" },
+      { day: 22, weekday: "سه شنبه", date: "1405/10/22", planned: 2, topic: "" },
+      { day: 23, weekday: "چهار شنبه", date: "1405/10/23", planned: 2, topic: "" },
+      { day: 24, weekday: "پنج شنبه", date: "1405/10/24", planned: 4, topic: "" },
+      { day: 25, weekday: "جمعه", date: "1405/10/25", planned: 4, topic: "" },
+      { day: 26, weekday: "شنبه", date: "1405/10/26", planned: 2, topic: "" },
+      { day: 27, weekday: "یک شنبه", date: "1405/10/27", planned: 2, topic: "" },
+      { day: 28, weekday: "دو شنبه", date: "1405/10/28", planned: 2, topic: "" },
+      { day: 29, weekday: "سه شنبه", date: "1405/10/29", planned: 2, topic: "" },
+      { day: 30, weekday: "چهار شنبه", date: "1405/10/30", planned: 2, topic: "" },
+      { day: 31, weekday: "پنج شنبه", date: "1405/11/01", planned: 4, topic: "" },
+      { day: 32, weekday: "جمعه", date: "1405/11/02", planned: 4, topic: "" },
+      { day: 33, weekday: "شنبه", date: "1405/11/03", planned: 2, topic: "" },
+      { day: 34, weekday: "یک شنبه", date: "1405/11/04", planned: 4, topic: "" },
+      { day: 35, weekday: "دو شنبه", date: "1405/11/05", planned: 2, topic: "" },
+      { day: 36, weekday: "سه شنبه", date: "1405/11/06", planned: 2, topic: "" },
+      { day: 37, weekday: "چهار شنبه", date: "1405/11/07", planned: 2, topic: "" },
+      { day: 38, weekday: "پنج شنبه", date: "1405/11/08", planned: 2, topic: "" },
+      { day: 39, weekday: "جمعه", date: "1405/11/09", planned: 0, topic: "آزمون" }
+    ];
+
+    let appLogs = [];
+
+    function toPersianDigits(val) {
+      const map = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+      return String(val).replace(/\d/g, d => map[Number(d)]);
+    }
+
+    function normalizeNumbers(str) {
+      const persian = [/۰/g, /۱/g, /۲/g, /۳/g, /۴/g, /۵/g, /۶/g, /۷/g, /۸/g, /۹/g];
+      const arabic = [/٠/g, /١/g, /٢/g, /٣/g, /٤/g, /٥/g, /٦/g, /٧/g, /٨/g, /٩/g];
+      let res = String(str);
+      for (let i = 0; i < 10; i++) {
+        res = res.replace(persian[i], i).replace(arabic[i], i);
+      }
+      return res;
+    }
+
+    function formatHours(num) {
+      const rounded = Math.round(num * 100) / 100;
+      return toPersianDigits(rounded);
+    }
+
+    // PWA Manifest setup (works seamlessly on GitHub Pages HTTPS)
+    function initPwaManifest() {
+      try {
+        const manifest = {
+          name: "برنامه مطالعاتی الهام بانو",
+          short_name: "الهام بانو",
+          start_url: ".",
+          display: "standalone",
+          background_color: "#fdf2f8",
+          theme_color: "#ec4899",
+          dir: "rtl",
+          lang: "fa",
+          icons: [
+            {
+              src: "data:image/png;base64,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",
+              sizes: "192x192",
+              type: "image/png"
+            }
+          ]
+        };
+        const blob = new Blob([JSON.stringify(manifest)], { type: "application/json" });
+        const url = URL.createObjectURL(blob);
+        const link = document.getElementById("pwa-manifest");
+        if (link) link.href = url;
+      } catch (e) {}
+    }
+
+    // Local persistence + IndexedDB backup
+    function openIDB() {
+      return new Promise((resolve, reject) => {
+        if (!window.indexedDB) return reject();
+        const req = indexedDB.open("ElhamStudyDB", 1);
+        req.onupgradeneeded = e => {
+          const db = e.target.result;
+          if (!db.objectStoreNames.contains("store")) {
+            db.createObjectStore("store");
+          }
+        };
+        req.onsuccess = e => resolve(e.target.result);
+        req.onerror = () => reject();
+      });
+    }
+
+    async function saveToIDB(key, value) {
+      try {
+        const db = await openIDB();
+        const tx = db.transaction("store", "readwrite");
+        tx.objectStore("store").put(value, key);
+      } catch (e) {}
+    }
+
+    async function loadFromIDB(key) {
+      try {
+        const db = await openIDB();
+        return await new Promise(resolve => {
+          const tx = db.transaction("store", "readonly");
+          const req = tx.objectStore("store").get(key);
+          req.onsuccess = () => resolve(req.result);
+          req.onerror = () => resolve(null);
+        });
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function saveLogsLocally() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appLogs));
+      } catch (e) {}
+      saveToIDB(STORAGE_KEY, appLogs);
+    }
+
+    async function loadLogsLocally() {
+      let loaded = null;
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) loaded = JSON.parse(raw);
+      } catch (e) {}
+      if (!Array.isArray(loaded)) {
+        const idbData = await loadFromIDB(STORAGE_KEY);
+        if (Array.isArray(idbData)) loaded = idbData;
+      }
+      if (Array.isArray(loaded)) {
+        appLogs = loaded.filter(item => item && typeof item.hours === "number" && item.hours > 0);
+      }
+    }
+
+    // Offline Queue & Automatic Online Sync (silent)
+    function getSyncQueue() {
+      try {
+        const raw = localStorage.getItem(QUEUE_KEY);
+        return raw ? JSON.parse(raw) : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveSyncQueue(queue) {
+      try {
+        localStorage.setItem(QUEUE_KEY, JSON.stringify(queue));
+      } catch (e) {}
+    }
+
+    function enqueueCloudSync(action, payload) {
+      const queue = getSyncQueue();
+      queue.push({ action, payload, ts: Date.now() });
+      saveSyncQueue(queue);
+      flushSyncQueue();
+    }
+
+    async function flushSyncQueue() {
+      if (!GOOGLE_SCRIPT_URL || !navigator.onLine) return;
+      const queue = getSyncQueue();
+      if (!queue.length) return;
+
+      const remaining = [];
+      for (const item of queue) {
+        try {
+          await fetch(GOOGLE_SCRIPT_URL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(item)
+          });
+        } catch (err) {
+          remaining.push(item);
+        }
+      }
+      saveSyncQueue(remaining);
+    }
+
+    async function fetchFromCloud() {
+      if (!GOOGLE_SCRIPT_URL || !navigator.onLine) return;
+      try {
+        const res = await fetch(GOOGLE_SCRIPT_URL);
+        const data = await res.json();
+        if (Array.isArray(data) && data.length > 0) {
+          const existingIds = new Set(appLogs.map(l => l.id));
+          let changed = false;
+          for (const item of data) {
+            if (item && item.id && !existingIds.has(item.id) && typeof item.hours === "number") {
+              appLogs.push(item);
+              changed = true;
+            }
+          }
+          if (changed) {
+            saveLogsLocally();
+            renderAll();
+          }
+        }
+      } catch (e) {}
+    }
+
+    window.addEventListener("online", () => {
+      flushSyncQueue();
+      fetchFromCloud();
+    });
+
+    // UI Populate
+    function populateSelects() {
+      const daySelect = document.getElementById("input-day-date");
+      daySelect.innerHTML = SCHEDULE_DAYS.map(d => {
+        const label = d.topic
+          ? `روز ${toPersianDigits(d.day)} - ${d.weekday} (${toPersianDigits(d.date)}) [${d.topic}]`
+          : `روز ${toPersianDigits(d.day)} - ${d.weekday} (${toPersianDigits(d.date)})`;
+        return `<option value="${d.date}">${label}</option>`;
+      }).join("");
+
+      const subSelect = document.getElementById("input-subject");
+      subSelect.innerHTML = SUBJECTS.map(s => `<option value="${s.id}">${s.name}</option>`).join("");
+    }
+
+    function switchTab(tab) {
+      document.getElementById("tab-main").classList.toggle("active", tab === "main");
+      document.getElementById("tab-days").classList.toggle("active", tab === "days");
+      document.getElementById("tab-btn-main").classList.toggle("active", tab === "main");
+      document.getElementById("tab-btn-days").classList.toggle("active", tab === "days");
+      try { localStorage.setItem(TAB_KEY, tab); } catch (e) {}
+    }
+
+    function showFeedback(msg, isError) {
+      const el = document.getElementById("form-feedback");
+      el.textContent = msg;
+      el.className = "form-feedback visible " + (isError ? "error" : "success");
+      setTimeout(() => {
+        el.className = "form-feedback";
+      }, 3000);
+    }
+
+    function handleStudySubmit(e) {
+      e.preventDefault();
+      const dateVal = document.getElementById("input-day-date").value;
+      const subjectId = document.getElementById("input-subject").value;
+      const rawHours = normalizeNumbers(document.getElementById("input-hours").value);
+      const hoursVal = parseFloat(rawHours);
+      const noteVal = document.getElementById("input-note").value.trim();
+
+      if (isNaN(hoursVal) || hoursVal <= 0 || hoursVal > 24) {
+        showFeedback("لطفاً ساعت مطالعه معتبر وارد کنید.", true);
+        return;
+      }
+
+      const entry = {
+        id: "log_" + Date.now() + "_" + Math.random().toString(36).slice(2, 7),
+        date: dateVal,
+        subjectId: subjectId,
+        hours: Math.round(hoursVal * 100) / 100,
+        note: noteVal
+      };
+
+      appLogs.push(entry);
+      saveLogsLocally();
+      enqueueCloudSync("add", entry);
+
+      document.getElementById("input-hours").value = "";
+      document.getElementById("input-note").value = "";
+      showFeedback("مطالعه با موفقیت ثبت شد.", false);
+      renderAll();
+    }
+
+    function deleteLog(logId) {
+      appLogs = appLogs.filter(l => l.id !== logId);
+      saveLogsLocally();
+      enqueueCloudSync("delete", { id: logId });
+      renderAll();
+    }
+
+    function renderKPIs() {
+      const totalHours = appLogs.reduce((sum, l) => sum + l.hours, 0);
+      const totalTarget = SUBJECTS.reduce((sum, s) => sum + s.target, 0);
+      const loggedDaysCount = new Set(appLogs.map(l => l.date)).size;
+      const pct = totalTarget > 0 ? Math.round((totalHours / totalTarget) * 100) : 0;
+
+      document.getElementById("kpi-total-hours").textContent = `${formatHours(totalHours)} ساعت`;
+      document.getElementById("kpi-progress-pct").textContent = `${toPersianDigits(pct)}٪`;
+      document.getElementById("kpi-logged-days").textContent = `${toPersianDigits(loggedDaysCount)} روز`;
+      document.getElementById("kpi-target-hours").textContent = `${toPersianDigits(totalTarget)} ساعت`;
+
+      document.getElementById("progress-label").textContent = `${formatHours(totalHours)} از ${toPersianDigits(totalTarget)} ساعت`;
+      document.getElementById("progress-fill").style.width = `${Math.min(100, pct)}%`;
+    }
+
+    function renderSubjectBars() {
+      const container = document.getElementById("subject-bars");
+      const subjectTotals = {};
+      SUBJECTS.forEach(s => subjectTotals[s.id] = 0);
+      appLogs.forEach(l => {
+        if (subjectTotals[l.subjectId] !== undefined) {
+          subjectTotals[l.subjectId] += l.hours;
+        }
+      });
+
+      // اسکیل‌آپ خودکار در صورت بیشتر شدن ساعات مطالعه از سقف ۲۰ ساعت
+      const maxLogged = Math.max(...Object.values(subjectTotals), 0);
+      const maxTarget = Math.max(...SUBJECTS.map(s => s.target), 20);
+      const scaleMax = Math.max(maxTarget, Math.ceil(maxLogged / 5) * 5);
+
+      document.getElementById("subject-scale-hint").textContent = `مقیاس تا ${toPersianDigits(scaleMax)} ساعت`;
+
+      container.innerHTML = SUBJECTS.map(s => {
+        const done = subjectTotals[s.id] || 0;
+        const barPct = scaleMax > 0 ? Math.min(100, (done / scaleMax) * 100) : 0;
+        const targetPct = scaleMax > 0 ? Math.min(100, (s.target / scaleMax) * 100) : 0;
+        const targetText = s.target > 0 ? `از ${toPersianDigits(s.target)}` : `هدف: ۰`;
+        return `
+          <div class="sub-row">
+            <div class="sub-row-head">
+              <span class="sub-name">${s.name}</span>
+              <span class="sub-nums">${formatHours(done)} ساعت (${targetText})</span>
+            </div>
+            <div class="sub-bar-bg">
+              <div class="sub-bar-fill" style="width: ${barPct}%;"></div>
+              ${s.target > 0 ? `<div class="sub-target-marker" style="right: ${targetPct}%;" title="هدف: ${s.target} ساعت"></div>` : ''}
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderDailyChart() {
+      const wrap = document.getElementById("daily-chart-wrap");
+      const dayTotals = {};
+      appLogs.forEach(l => {
+        dayTotals[l.date] = (dayTotals[l.date] || 0) + l.hours;
+      });
+
+      // فقط روزهایی که عدد وارد شده نمایش داده می‌شوند
+      const loggedDates = SCHEDULE_DAYS
+        .filter(d => dayTotals[d.date] > 0)
+        .map(d => ({ date: d.date, shortDate: d.date.slice(5), hours: dayTotals[d.date] }));
+
+      if (loggedDates.length === 0) {
+        document.getElementById("daily-scale-hint").textContent = "روزهای ثبت‌شده";
+        wrap.innerHTML = `<div class="empty-chart-msg">هنوز ساعت مطالعه‌ای ثبت نشده است.</div>`;
+        return;
+      }
+
+      // اسکیل‌آپ خودکار نمودار میله‌ای برای ساعات بالاتر از برنامه
+      const maxDayHours = Math.max(...loggedDates.map(d => d.hours), 4);
+      const scaleMax = Math.ceil(maxDayHours);
+      document.getElementById("daily-scale-hint").textContent = `سقف نمودار: ${toPersianDigits(scaleMax)} ساعت`;
+
+      const maxBarPx = 92;
+      wrap.innerHTML = `
+        <div class="daily-chart">
+          ${loggedDates.map(d => {
+            const hPx = Math.max(8, Math.round((d.hours / scaleMax) * maxBarPx));
+            return `
+              <div class="daily-bar-col">
+                <div class="daily-bar-val">${formatHours(d.hours)}</div>
+                <div class="daily-bar" style="height: ${hPx}px;"></div>
+                <div class="daily-bar-lbl">${toPersianDigits(d.shortDate)}</div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `;
+    }
+
+    function renderAllDays() {
+      const list = document.getElementById("days-list");
+      const subMap = {};
+      SUBJECTS.forEach(s => subMap[s.id] = s.name);
+
+      list.innerHTML = SCHEDULE_DAYS.map(d => {
+        const logs = appLogs.filter(l => l.date === d.date);
+        const totalDone = logs.reduce((s, l) => s + l.hours, 0);
+        const isLogged = totalDone > 0;
+        const isExam = d.topic === "آزمون";
+        const itemClass = isExam ? "day-item exam" : (isLogged ? "day-item logged" : "day-item");
+
+        const planBadge = isExam
+          ? `<span class="badge badge-plan">روز آزمون</span>`
+          : `<span class="badge badge-plan">برنامه: ${toPersianDigits(d.planned)} ساعت</span>`;
+        const doneBadge = isLogged
+          ? `<span class="badge badge-done">ثبت‌شده: ${formatHours(totalDone)} ساعت</span>`
+          : "";
+
+        const logsHtml = logs.length > 0 ? `
+          <div class="day-logs-list">
+            ${logs.map(l => `
+              <div class="log-entry-row">
+                <div class="log-entry-info">
+                  <span class="log-entry-sub">${subMap[l.subjectId] || ''} — ${formatHours(l.hours)} ساعت</span>
+                  ${l.note ? `<span class="log-entry-note">${l.note}</span>` : ''}
+                </div>
+                <button type="button" class="btn-del" onclick="deleteLog('${l.id}')">حذف</button>
+              </div>
+            `).join("")}
+          </div>
+        ` : "";
+
+        return `
+          <div class="${itemClass}">
+            <div class="day-top">
+              <div class="day-title">روز ${toPersianDigits(d.day)} — ${d.weekday} (${toPersianDigits(d.date)})</div>
+              <div class="day-badges">${planBadge}${doneBadge}</div>
+            </div>
+            ${logsHtml}
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderAll() {
+      renderKPIs();
+      renderSubjectBars();
+      renderDailyChart();
+      renderAllDays();
+    }
+
+    (async function init() {
+      initPwaManifest();
+      populateSelects();
+      await loadLogsLocally();
+
+      try {
+        const savedTab = localStorage.getItem(TAB_KEY);
+        if (savedTab === "days") switchTab("days");
+      } catch (e) {}
+
+      renderAll();
+      flushSyncQueue();
+      fetchFromCloud();
+    })();
+  </script>
+</body>
+</html>
